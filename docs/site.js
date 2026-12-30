@@ -429,13 +429,6 @@ if (page === "home" || page === "contact") {
 }
 
 
-if (page === "home") {
-  const replay = document.createElement("button");
-  replay.className = "replay";
-  replay.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg> Replay intro';
-  replay.onclick = () => { window.scrollTo(0,0); location.reload(); };
-  document.querySelector(".scene.gown").append(replay);
-}
 if ("IntersectionObserver" in window) {
   const entrance = new IntersectionObserver(entries => {
     for (const entry of entries) {

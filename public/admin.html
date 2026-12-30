@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio | Arunachalam Haute Couture</title>
+<link rel="stylesheet" href="/admin.css">
+<body>
+<header><span><img class="studio-mark" src="/images/boutique-logo.png" alt="">Arunachalam Haute Couture</span><a href="/" target="_blank">View website ↗</a><button id="exit" hidden>Sign out</button></header>
+<form id="login" hidden><small>PRIVATE STUDIO</small><h1>Welcome back</h1>
+<label>Studio password<input type="password" name="password" required autocomplete="current-password"></label>
+<button class="primary">Sign in</button></form>
+<main hidden><nav></nav><div class="bar"><h1></h1><button class="primary" id="add"></button></div><div id="categories">
+<div id="choices"></div>
+<div id="manage"><button id="create">+ New category</button><button id="rename">Rename category</button><button id="remove">Remove empty category</button></div>
+<form id="categoryForm" hidden><label>Category name<input maxlength="40" required placeholder="e.g. Lehengas"></label><button class="primary">Save category</button><button type="button" id="cancel">Cancel</button></form>
+</div><section></section></main>
+<dialog><form id="editor"><div class="bar"><h2></h2><button type="button" id="close" aria-label="Close">×</button></div>
+<div id="fields"></div><p role="alert"></p><button class="primary">Save changes</button></form></dialog>
+<output role="status" hidden></output>
+<script src="/admin.js"></script></body></html>

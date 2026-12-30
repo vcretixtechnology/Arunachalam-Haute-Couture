@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Arunachalam Haute Couture</title>
+  <link rel="stylesheet" href="/Arunachalam-Haute-Couture/style.css">
+  <script defer src="/Arunachalam-Haute-Couture/site.js"></script>
+</head>
+<body>
+  <div id="curtain" hidden aria-hidden="true">
+    <div class="drape"></div><div class="drape right"></div>
+    <div class="insignia">
+      <img class="studio-mark" src="/Arunachalam-Haute-Couture/images/boutique-logo.png" alt="" fetchpriority="high">
+      <div>Arunachalam</div><small>Haute Couture</small>
+    </div>
+  </div>
+  <script>
+    if (location.pathname === "/Arunachalam-Haute-Couture/") {
+      document.getElementById("curtain").hidden = false;
+      window.openStudio = () => {
+        const stage = document.getElementById("curtain");
+        if (!stage) return;
+        stage.remove();
+        document.dispatchEvent(new Event("studio-open"));
+      };
+      window.addEventListener("load", () => {
+        if (!document.hidden) setTimeout(window.openStudio,6500);
+        else document.addEventListener("visibilitychange",()=>setTimeout(window.openStudio,6500),{once:true});
+      });
+    }
+  </script>
+  <script defer src="/Arunachalam-Haute-Couture/curtain.js"></script>
+  <header>
+    <a href="/Arunachalam-Haute-Couture/" class="brand"><img class="studio-mark" src="/Arunachalam-Haute-Couture/images/boutique-logo.png" alt="">Arunachalam Haute Couture</a>
+    <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><span></span></button>
+    <nav id="navigation" aria-label="Main">
+      <a href="/Arunachalam-Haute-Couture/">Home</a>
+      <a href="/Arunachalam-Haute-Couture/collection/">Collection</a>
+      <a href="/Arunachalam-Haute-Couture/services/">Services</a>
+      <a href="/Arunachalam-Haute-Couture/about/">About</a>
+      <a href="/Arunachalam-Haute-Couture/contact/">Contact</a>
+    </nav>
+  </header>
+  <main></main>
+</body>
+</html>
+

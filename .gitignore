@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README.md
+!/build.py
+!/docs/
+!/public/
+/public/images/
+!/supabase/
+!/preview.py
+!/studio.py
+!/defaults.json

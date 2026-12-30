@@ -1,0 +1,264 @@
+{
+  "collection": [
+    {
+      "id": "c2",
+      "name": "Magenta Keyhole Blouse",
+      "detail": "Blouses",
+      "photo": "look2"
+    },
+    {
+      "id": "c13",
+      "name": "Imperial Plum Satin Gown",
+      "detail": "Gowns",
+      "photo": "look13"
+    },
+    {
+      "id": "c5",
+      "name": "Midnight Floral Gown",
+      "detail": "Gowns",
+      "photo": "look5"
+    },
+    {
+      "id": "c15",
+      "name": "Jewel-Tone Pleated Saree",
+      "detail": "Sarees",
+      "photo": "look15"
+    },
+    {
+      "id": "c0",
+      "name": "Rose Brocade Blouse",
+      "detail": "Blouses",
+      "photo": "look0"
+    },
+    {
+      "id": "c11",
+      "name": "Coral Wrap Gown",
+      "detail": "Gowns",
+      "photo": "look11"
+    },
+    {
+      "id": "c1",
+      "name": "Mustard Tie-Back Blouse",
+      "detail": "Blouses",
+      "photo": "look1"
+    },
+    {
+      "id": "c6",
+      "name": "Turquoise Embroidered Blouse",
+      "detail": "Blouses",
+      "photo": "look6"
+    },
+    {
+      "id": "c9",
+      "name": "Ruby Bow-Back Blouse",
+      "detail": "Blouses",
+      "photo": "look9"
+    },
+    {
+      "id": "c14",
+      "name": "Sage Draped Gown",
+      "detail": "Gowns",
+      "photo": "look14"
+    },
+    {
+      "id": "c12",
+      "name": "Burgundy Evening Gown",
+      "detail": "Gowns",
+      "photo": "look12"
+    },
+    {
+      "id": "c4",
+      "name": "Slate Pleated Dress",
+      "detail": "Dresses",
+      "photo": "look4"
+    },
+    {
+      "id": "c3",
+      "name": "Ivory Collared Dress",
+      "detail": "Dresses",
+      "photo": "look3"
+    },
+    {
+      "id": "c7",
+      "name": "Seafoam Pleated Skirt Set",
+      "detail": "Kidswear",
+      "photo": "look7"
+    },
+    {
+      "id": "c8",
+      "name": "Lilac Ruffle Dress",
+      "detail": "Kidswear",
+      "photo": "look8"
+    },
+    {
+      "id": "c10",
+      "name": "Powder Blue Lace Dress",
+      "detail": "Kidswear",
+      "photo": "look10"
+    }
+  ],
+  "services": [
+    {
+      "id": "custom0",
+      "name": "Bridal Blouse",
+      "detail": "Match your wedding saree with a custom neckline, sleeve length and embroidered borders.",
+      "photo": "pink-bridal-blouse",
+      "label": "Enquire"
+    },
+    {
+      "id": "custom1",
+      "name": "Bridal Lehenga",
+      "detail": "Plan the flare of your skirt, the fit of your choli and the drape of your dupatta together.",
+      "photo": "linen-example-lehenga",
+      "label": "Enquire",
+      "room": ""
+    },
+    {
+      "id": "custom2",
+      "name": "Bridal Gown",
+      "detail": "Choose a fitted bodice and a skirt that falls the way you want as you walk.",
+      "photo": "champagne-bridal-gown",
+      "label": "Enquire"
+    },
+    {
+      "id": "custom3",
+      "name": "Western Wear",
+      "detail": "From collared day dresses to evening silhouettes, choose your cut, sleeves and hemline.",
+      "photo": "look4",
+      "label": "Enquire"
+    },
+    {
+      "id": "custom4",
+      "name": "Designer Blouse",
+      "detail": "Personalise the back, ties and sleeve details to complement your saree.",
+      "photo": "look9",
+      "label": "Enquire"
+    },
+    {
+      "id": "custom5",
+      "name": "Aari Work Blouse",
+      "detail": "Choose motifs and thread colours for hand embroidery around the neckline and sleeves.",
+      "photo": "red-aari-blouse",
+      "label": "Enquire"
+    },
+    {
+      "id": "custom6",
+      "name": "Corset Blouse",
+      "detail": "Shape the bodice with structured panels and a neckline tailored to your measurements.",
+      "photo": "linen-example-corset",
+      "label": "Enquire",
+      "room": ""
+    },
+    {
+      "id": "custom7",
+      "name": "Kids\u2019 Dresses",
+      "detail": "Choose a party dress with soft details and room to move.",
+      "photo": "look10",
+      "label": "Enquire"
+    },
+    {
+      "id": "custom8",
+      "name": "Saree Pre-Pleating",
+      "detail": "Have the pleats set to your height and preferred drape before the occasion.",
+      "photo": "linen-look15",
+      "label": "Enquire",
+      "room": ""
+    },
+    {
+      "id": "s0",
+      "name": "Gown Stitching",
+      "detail": "Long frocks & evening wear",
+      "photo": "linen-gown0",
+      "label": "Book fitting",
+      "room": ""
+    },
+    {
+      "id": "s3",
+      "name": "Custom Alterations & Fitting",
+      "detail": "Precision tailoring & restyling",
+      "photo": "linen-studio2",
+      "label": "Enquire",
+      "room": ""
+    }
+  ],
+  "images": [
+    {
+      "id": "gown0",
+      "photo": "gown0",
+      "name": "Imperial Plum Evening Gown",
+      "detail": "Satin finish, cap sleeves and a full skirt",
+      "occasion": "Receptions and evening celebrations"
+    },
+    {
+      "id": "gown1",
+      "photo": "gown1",
+      "name": "Peach Satin Wrap Gown",
+      "detail": "Satin finish with a wrap bodice and flutter sleeves",
+      "occasion": "Engagements and garden parties"
+    },
+    {
+      "id": "gown2",
+      "photo": "gown2",
+      "name": "Burgundy Piped Gown",
+      "detail": "Long sleeves with contrast piping",
+      "occasion": "Formal dinners and festive evenings"
+    },
+    {
+      "id": "gown3",
+      "photo": "gown3",
+      "name": "Sage Draped Gown",
+      "detail": "Satin finish with a sheer yoke and cascading drape",
+      "occasion": "Daytime weddings and cocktail receptions"
+    },
+    {
+      "id": "blouse0",
+      "photo": "blouse0",
+      "name": "Magenta Keyhole Blouse",
+      "detail": "Gold-toned embellishment around a keyhole back",
+      "occasion": "Wedding receptions and festive sarees"
+    },
+    {
+      "id": "blouse1",
+      "photo": "blouse1",
+      "name": "Mustard Tie-Back Blouse",
+      "detail": "Embroidered sleeves and tassel ties",
+      "occasion": "Haldi ceremonies and festive gatherings"
+    },
+    {
+      "id": "blouse2",
+      "photo": "blouse2",
+      "name": "Teal Embroidered Blouse",
+      "detail": "Decorative embroidery and contrast sleeve borders",
+      "occasion": "Engagements and family celebrations"
+    },
+    {
+      "id": "blouse3",
+      "photo": "blouse3",
+      "name": "Maroon Brocade Blouse",
+      "detail": "Brocade detailing with a rounded back cutout",
+      "occasion": "Traditional weddings and festivals"
+    },
+    {
+      "id": "studio2",
+      "photo": "studio-detail",
+      "name": "Studio at work"
+    },
+    {
+      "id": "gown-room",
+      "photo": "gown-room",
+      "name": "Gown room"
+    },
+    {
+      "id": "blouse-room",
+      "photo": "blouse-room",
+      "name": "Blouse room"
+    }
+  ],
+  "categories": [
+    "Gowns",
+    "Blouses",
+    "Sarees",
+    "Dresses",
+    "Kidswear"
+  ]
+}

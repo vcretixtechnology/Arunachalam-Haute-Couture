@@ -222,7 +222,7 @@ if (page === "home") {
     <p>Before the first cut, we talk about the fit, the fabric and the occasion. A blouse neckline, the drape of a saree or the sweep of a gown gives us a starting point for a piece made around you.</p>
     <a class="cta" href="/Arunachalam-Haute-Couture/about/">Meet the team</a></div></div></section>`);
   main.insertAdjacentHTML("afterend", `<footer>
-    <div><a class="brand" href="/Arunachalam-Haute-Couture/"><img class="studio-mark" src="/Arunachalam-Haute-Couture/images/boutique-logo.png" alt="">Arunachalam Haute Couture</a>
+    <div><a class="brand" href="/Arunachalam-Haute-Couture/"><img class="studio-mark" src="/Arunachalam-Haute-Couture/images/boutique-logo.png?v=gold2" alt="Arunachalam Haute Couture"></a>
       <p>Thoraipakkam, Chennai</p>
       <a href="https://share.google/vmjHpFqRdfkdK2S2G">Get directions ↗</a>
     </div>

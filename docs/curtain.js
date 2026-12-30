@@ -18,7 +18,7 @@
   }
   const fabric = new Image();
   fabric.src="/Arunachalam-Haute-Couture/images/silk.webp";
-  Promise.race([fabric.decode().catch(()=>{}),new Promise(done=>setTimeout(done,700))]).then(()=>{
+  Promise.race([Promise.allSettled([fabric.decode(),stage.querySelector("img").decode()]),new Promise(done=>setTimeout(done,1800))]).then(()=>{
     document.addEventListener("visibilitychange",begin,options);
     begin();
   });

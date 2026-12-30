@@ -38,7 +38,7 @@ output{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:14
 [role=alert]{color:#ffcabb}
 @media(max-width:600px){header span{font-size:13px}header{font-size:12px}button{padding:9px 12px}nav{gap:6px;font-size:14px}.bar{margin:14px 0}main{margin-top:22px}}
 header span{display:flex;align-items:center;gap:6px}
-.studio-mark{display:block;width:3.4em;height:auto;flex:none;clip-path:inset(4% 5% 1% 9%);mix-blend-mode:screen}
+.studio-mark{display:block;width:3.4em;height:auto;flex:none;clip-path:inset(0 0 28%);margin-bottom:-.45em}
 header a,header button{white-space:nowrap;flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:42px}
 header a{text-decoration:none}
 header a:hover{text-decoration:underline}
